@@ -15,5 +15,6 @@ All plant data in these projects is simulated.
 
 ## Skills
 - **Industrial:** PLC, SCADA, alarm management, FAT/SAT
+- **MES:** 3 years with Sepasoft MES on Ignition in the process industry: design, configuration, OPC UA integration, FAT/SAT and support
 - **Currently learning:** Microsoft Azure, Python, document search (RAG), AI agents and MLOps
 - **Preparing for:** Microsoft AI-103 exam
